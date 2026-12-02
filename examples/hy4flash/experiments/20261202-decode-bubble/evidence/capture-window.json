@@ -1,0 +1,7 @@
+{
+  "barrier_epoch": 1796232252.6568558,
+  "stop_requested_epoch": 1796232255.6569164,
+  "control_window_seconds": 3.000060558319092,
+  "steady_confirmed_epoch": 1796232252.2413821,
+  "parsed_before_stopping_load": false
+}

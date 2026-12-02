@@ -1,0 +1,36 @@
+{
+  "probe_checks": [
+    {
+      "port": 8200,
+      "baseline_repeat_equal": true,
+      "candidate_repeat_equal": true,
+      "cross_version_equal": true
+    },
+    {
+      "port": 8201,
+      "baseline_repeat_equal": true,
+      "candidate_repeat_equal": true,
+      "cross_version_equal": true
+    },
+    {
+      "port": 8202,
+      "baseline_repeat_equal": true,
+      "candidate_repeat_equal": true,
+      "cross_version_equal": true
+    },
+    {
+      "port": 8203,
+      "baseline_repeat_equal": true,
+      "candidate_repeat_equal": true,
+      "cross_version_equal": true
+    }
+  ],
+  "scope": "greedy128 tokens, same prompt/seed per rank; does not replace whole-model accuracy",
+  "baseline_full_rows": 128,
+  "candidate_full_rows": 128,
+  "full_output_comparison": {
+    "matched_inputs": 128,
+    "equal_predictions": 5,
+    "different_predictions": 123
+  }
+}

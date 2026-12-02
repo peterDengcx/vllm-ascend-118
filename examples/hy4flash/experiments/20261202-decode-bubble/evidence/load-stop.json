@@ -1,0 +1,14 @@
+{
+  "epoch": 1796232256.748744,
+  "intentionally_incomplete_performance_run": true,
+  "phase": {
+    "phase": "formal",
+    "pid": 24274,
+    "pgid": 24274,
+    "start_ticks": "10856180",
+    "started_at": 1796232224.6241567,
+    "command": "ais_bench --models vllm_api_chat_temp --datasets gsm8k_gen_0_shot_cot_str_perf --mode perf --summarizer default_perf --work-dir /experiment/hy4-decode-cpu-wait-20261202-run02/candidate-run01/outputs --num-warmups 0 --num-prompts 128 --config-dir /experiment/hy4-decode-cpu-wait-20261202-run02/candidate-run01/aisbench/ais_bench/benchmark/configs"
+  },
+  "parsed_before_stopping_load": false,
+  "signal": "SIGINT"
+}

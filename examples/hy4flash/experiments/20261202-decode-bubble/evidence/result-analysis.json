@@ -1,0 +1,429 @@
+{
+  "runs": [
+    {
+      "run": "/experiment/engram-metadata-overlap-20261202/candidate-run01",
+      "ranks": [
+        {
+          "rank": 0,
+          "full_free_overlapping_preparation_median_ms": 7.2785165,
+          "cpu_length_update_calls": 30,
+          "cpu_length_update_mean_ms": 48.253584333333336,
+          "cpu_snapshot_producer_calls": 30,
+          "metadata_free_fraction": 1.0,
+          "metadata_calls": 30,
+          "build_calls": 210,
+          "tolist_calls_within_build_per_metadata": 21.0,
+          "build_sum_per_metadata_ms": 3.52459,
+          "metadata_mean_ms": 5.014195666666667,
+          "finish_mean_ms": 1.1884986666666666,
+          "host_preparation_mean_ms": 8.422462666666666,
+          "free_within_host_preparation_per_call_ms": 7.5945901,
+          "longest_contiguous_free_median_ms": 7.2785165,
+          "whole_interior_free_ratio": 0.10579501976655267,
+          "iteration_period_mean_ms": 86.35760997903758,
+          "window_ms": 2588.793344,
+          "db": "/experiment/engram-metadata-overlap-20261202/candidate-run01/profiles/dp0_pp0_tp0_dcp0_ep0_rank0_84079_20261202153004011_ascend_pt/ASCEND_PROFILER_OUTPUT/ascend_pytorch_profiler_0.db"
+        },
+        {
+          "rank": 1,
+          "full_free_overlapping_preparation_median_ms": 7.374912999999999,
+          "cpu_length_update_calls": 30,
+          "cpu_length_update_mean_ms": 48.53095033333334,
+          "cpu_snapshot_producer_calls": 30,
+          "metadata_free_fraction": 1.0,
+          "metadata_calls": 30,
+          "build_calls": 210,
+          "tolist_calls_within_build_per_metadata": 21.0,
+          "build_sum_per_metadata_ms": 3.4262973333333333,
+          "metadata_mean_ms": 4.876541333333334,
+          "finish_mean_ms": 1.591019,
+          "host_preparation_mean_ms": 8.695495,
+          "free_within_host_preparation_per_call_ms": 7.967620933333333,
+          "longest_contiguous_free_median_ms": 7.374912999999999,
+          "whole_interior_free_ratio": 0.11041847417543423,
+          "iteration_period_mean_ms": 86.29132906595866,
+          "window_ms": 2588.793344,
+          "db": "/experiment/engram-metadata-overlap-20261202/candidate-run01/profiles/dp1_pp0_tp0_dcp0_ep1_rank0_84078_20261202153004011_ascend_pt/ASCEND_PROFILER_OUTPUT/ascend_pytorch_profiler_1.db"
+        },
+        {
+          "rank": 2,
+          "full_free_overlapping_preparation_median_ms": 6.3906054999999995,
+          "cpu_length_update_calls": 30,
+          "cpu_length_update_mean_ms": 49.128926,
+          "cpu_snapshot_producer_calls": 30,
+          "metadata_free_fraction": 1.0,
+          "metadata_calls": 30,
+          "build_calls": 210,
+          "tolist_calls_within_build_per_metadata": 21.0,
+          "build_sum_per_metadata_ms": 2.909513,
+          "metadata_mean_ms": 4.142984,
+          "finish_mean_ms": 1.424915,
+          "host_preparation_mean_ms": 7.503938333333333,
+          "free_within_host_preparation_per_call_ms": 6.918805633333334,
+          "longest_contiguous_free_median_ms": 6.3906054999999995,
+          "whole_interior_free_ratio": 0.0960363566973077,
+          "iteration_period_mean_ms": 86.31961099032698,
+          "window_ms": 2588.793344,
+          "db": "/experiment/engram-metadata-overlap-20261202/candidate-run01/profiles/dp2_pp0_tp0_dcp0_ep2_rank0_84080_20261202153004010_ascend_pt/ASCEND_PROFILER_OUTPUT/ascend_pytorch_profiler_2.db"
+        },
+        {
+          "rank": 3,
+          "full_free_overlapping_preparation_median_ms": 6.645066999999999,
+          "cpu_length_update_calls": 30,
+          "cpu_length_update_mean_ms": 48.804400666666666,
+          "cpu_snapshot_producer_calls": 30,
+          "metadata_free_fraction": 1.0,
+          "metadata_calls": 30,
+          "build_calls": 210,
+          "tolist_calls_within_build_per_metadata": 21.0,
+          "build_sum_per_metadata_ms": 3.2134656666666666,
+          "metadata_mean_ms": 4.560565,
+          "finish_mean_ms": 1.421275,
+          "host_preparation_mean_ms": 7.990806,
+          "free_within_host_preparation_per_call_ms": 7.251588366666666,
+          "longest_contiguous_free_median_ms": 6.645066999999999,
+          "whole_interior_free_ratio": 0.10085623196039861,
+          "iteration_period_mean_ms": 86.3458236058553,
+          "window_ms": 2588.793344,
+          "db": "/experiment/engram-metadata-overlap-20261202/candidate-run01/profiles/dp3_pp0_tp0_dcp0_ep3_rank0_84081_20261202153004010_ascend_pt/ASCEND_PROFILER_OUTPUT/ascend_pytorch_profiler_3.db"
+        }
+      ],
+      "performance": {
+        "Benchmark Duration": {
+          "total": "134326.0873 ms"
+        },
+        "Total Requests": {
+          "total": 128
+        },
+        "Failed Requests": {
+          "total": 0
+        },
+        "Success Requests": {
+          "total": 128
+        },
+        "Concurrency": {
+          "total": 29.4286
+        },
+        "Max Concurrency": {
+          "total": 32
+        },
+        "Request Throughput": {
+          "total": "0.9529 req/s"
+        },
+        "Total Input Tokens": {
+          "total": 16779904
+        },
+        "Total Generated Tokens": {
+          "total": 131072
+        },
+        "Input Token Throughput": {
+          "total": "124919.175 token/s"
+        },
+        "Output Token Throughput": {
+          "total": "975.7747 token/s"
+        },
+        "Total Token Throughput": {
+          "total": "125894.9497 token/s"
+        }
+      }
+    },
+    {
+      "run": "/experiment/decode-preparation-fix-20261202/candidate-run02",
+      "ranks": [
+        {
+          "rank": 0,
+          "full_free_overlapping_preparation_median_ms": 4.281898,
+          "cpu_length_update_calls": 31,
+          "cpu_length_update_mean_ms": 47.99278387096774,
+          "cpu_snapshot_producer_calls": 31,
+          "metadata_free_fraction": 1.0,
+          "metadata_calls": 31,
+          "build_calls": 217,
+          "tolist_calls_within_build_per_metadata": 3.0,
+          "build_sum_per_metadata_ms": 0.5486041935483872,
+          "metadata_mean_ms": 1.9809725806451612,
+          "finish_mean_ms": 1.7126974193548388,
+          "host_preparation_mean_ms": 5.598868064516129,
+          "free_within_host_preparation_per_call_ms": 4.713244580645162,
+          "longest_contiguous_free_median_ms": 4.281898,
+          "whole_interior_free_ratio": 0.07708811557868507,
+          "iteration_period_mean_ms": 84.31591987609863,
+          "window_ms": 2613.291264,
+          "db": "/experiment/decode-preparation-fix-20261202/candidate-run02/profiles/dp0_pp0_tp0_dcp0_ep0_rank0_115990_20261202162934889_ascend_pt/ASCEND_PROFILER_OUTPUT/ascend_pytorch_profiler_0.db"
+        },
+        {
+          "rank": 1,
+          "full_free_overlapping_preparation_median_ms": 4.56388,
+          "cpu_length_update_calls": 31,
+          "cpu_length_update_mean_ms": 48.130616129032255,
+          "cpu_snapshot_producer_calls": 31,
+          "metadata_free_fraction": 1.0,
+          "metadata_calls": 31,
+          "build_calls": 217,
+          "tolist_calls_within_build_per_metadata": 3.0,
+          "build_sum_per_metadata_ms": 0.533483870967742,
+          "metadata_mean_ms": 1.8486109677419356,
+          "finish_mean_ms": 2.098873548387097,
+          "host_preparation_mean_ms": 5.894408064516129,
+          "free_within_host_preparation_per_call_ms": 4.989572096774194,
+          "longest_contiguous_free_median_ms": 4.56388,
+          "whole_interior_free_ratio": 0.07716937976952576,
+          "iteration_period_mean_ms": 84.30887037707913,
+          "window_ms": 2613.291264,
+          "db": "/experiment/decode-preparation-fix-20261202/candidate-run02/profiles/dp1_pp0_tp0_dcp0_ep1_rank0_115991_20261202162934889_ascend_pt/ASCEND_PROFILER_OUTPUT/ascend_pytorch_profiler_1.db"
+        },
+        {
+          "rank": 2,
+          "full_free_overlapping_preparation_median_ms": 4.84329,
+          "cpu_length_update_calls": 31,
+          "cpu_length_update_mean_ms": 48.28830548387097,
+          "cpu_snapshot_producer_calls": 31,
+          "metadata_free_fraction": 1.0,
+          "metadata_calls": 31,
+          "build_calls": 217,
+          "tolist_calls_within_build_per_metadata": 3.0,
+          "build_sum_per_metadata_ms": 0.5321445161290322,
+          "metadata_mean_ms": 1.8410577419354839,
+          "finish_mean_ms": 2.3203212903225805,
+          "host_preparation_mean_ms": 6.1364619354838705,
+          "free_within_host_preparation_per_call_ms": 5.3142934838709674,
+          "longest_contiguous_free_median_ms": 4.84329,
+          "whole_interior_free_ratio": 0.08255679608777049,
+          "iteration_period_mean_ms": 84.29101974733415,
+          "window_ms": 2613.291264,
+          "db": "/experiment/decode-preparation-fix-20261202/candidate-run02/profiles/dp2_pp0_tp0_dcp0_ep2_rank0_115992_20261202162934890_ascend_pt/ASCEND_PROFILER_OUTPUT/ascend_pytorch_profiler_2.db"
+        },
+        {
+          "rank": 3,
+          "full_free_overlapping_preparation_median_ms": 4.802515,
+          "cpu_length_update_calls": 31,
+          "cpu_length_update_mean_ms": 48.05720741935484,
+          "cpu_snapshot_producer_calls": 31,
+          "metadata_free_fraction": 1.0,
+          "metadata_calls": 31,
+          "build_calls": 217,
+          "tolist_calls_within_build_per_metadata": 3.0,
+          "build_sum_per_metadata_ms": 0.5302377419354839,
+          "metadata_mean_ms": 1.8845064516129033,
+          "finish_mean_ms": 2.154251612903226,
+          "host_preparation_mean_ms": 6.037827419354839,
+          "free_within_host_preparation_per_call_ms": 5.277934677419355,
+          "longest_contiguous_free_median_ms": 4.802515,
+          "whole_interior_free_ratio": 0.08200610852384498,
+          "iteration_period_mean_ms": 84.33955510457356,
+          "window_ms": 2613.291264,
+          "db": "/experiment/decode-preparation-fix-20261202/candidate-run02/profiles/dp3_pp0_tp0_dcp0_ep3_rank0_115993_20261202162934891_ascend_pt/ASCEND_PROFILER_OUTPUT/ascend_pytorch_profiler_3.db"
+        }
+      ],
+      "performance": {
+        "Benchmark Duration": {
+          "total": "137068.3757 ms"
+        },
+        "Total Requests": {
+          "total": 128
+        },
+        "Failed Requests": {
+          "total": 0
+        },
+        "Success Requests": {
+          "total": 128
+        },
+        "Concurrency": {
+          "total": 29.6063
+        },
+        "Max Concurrency": {
+          "total": 32
+        },
+        "Request Throughput": {
+          "total": "0.9338 req/s"
+        },
+        "Total Input Tokens": {
+          "total": 16779904
+        },
+        "Total Generated Tokens": {
+          "total": 131072
+        },
+        "Input Token Throughput": {
+          "total": "122419.9522 token/s"
+        },
+        "Output Token Throughput": {
+          "total": "956.2527 token/s"
+        },
+        "Total Token Throughput": {
+          "total": "123376.2048 token/s"
+        }
+      },
+      "deterministic_probe_checks": [
+        {
+          "port": 8200,
+          "repeat_equal": true
+        },
+        {
+          "port": 8201,
+          "repeat_equal": true
+        },
+        {
+          "port": 8202,
+          "repeat_equal": true
+        },
+        {
+          "port": 8203,
+          "repeat_equal": true
+        }
+      ]
+    },
+    {
+      "run": "/experiment/hy4-decode-cpu-wait-20261202-run02/candidate-run01",
+      "ranks": [
+        {
+          "rank": 0,
+          "full_free_overlapping_preparation_median_ms": 1.226057,
+          "cpu_length_update_calls": 32,
+          "cpu_length_update_mean_ms": 2.2940434375,
+          "cpu_snapshot_producer_calls": 32,
+          "metadata_free_fraction": 0.003964708095967684,
+          "metadata_calls": 32,
+          "build_calls": 224,
+          "tolist_calls_within_build_per_metadata": 3.0,
+          "build_sum_per_metadata_ms": 0.5508403125,
+          "metadata_mean_ms": 1.836894375,
+          "finish_mean_ms": 45.0368115625,
+          "host_preparation_mean_ms": 48.741014375,
+          "free_within_host_preparation_per_call_ms": 1.71846434375,
+          "longest_contiguous_free_median_ms": 1.226057,
+          "whole_interior_free_ratio": 0.03581581277478783,
+          "iteration_period_mean_ms": 80.49959521139822,
+          "window_ms": 2575.310592,
+          "db": "/experiment/hy4-decode-cpu-wait-20261202-run02/candidate-run01/profiles/dp0_pp0_tp0_dcp0_ep0_rank0_20067_20261202172412315_ascend_pt/ASCEND_PROFILER_OUTPUT/ascend_pytorch_profiler_0.db"
+        },
+        {
+          "rank": 1,
+          "full_free_overlapping_preparation_median_ms": 1.432333,
+          "cpu_length_update_calls": 32,
+          "cpu_length_update_mean_ms": 2.442455,
+          "cpu_snapshot_producer_calls": 32,
+          "metadata_free_fraction": 0.004619434795911243,
+          "metadata_calls": 32,
+          "build_calls": 224,
+          "tolist_calls_within_build_per_metadata": 3.0,
+          "build_sum_per_metadata_ms": 0.565300625,
+          "metadata_mean_ms": 1.9110021875,
+          "finish_mean_ms": 44.731049999999996,
+          "host_preparation_mean_ms": 48.5261896875,
+          "free_within_host_preparation_per_call_ms": 1.98382321875,
+          "longest_contiguous_free_median_ms": 1.432333,
+          "whole_interior_free_ratio": 0.0396541936794861,
+          "iteration_period_mean_ms": 80.55989444255829,
+          "window_ms": 2575.310592,
+          "db": "/experiment/hy4-decode-cpu-wait-20261202-run02/candidate-run01/profiles/dp1_pp0_tp0_dcp0_ep1_rank0_20068_20261202172412316_ascend_pt/ASCEND_PROFILER_OUTPUT/ascend_pytorch_profiler_1.db"
+        },
+        {
+          "rank": 2,
+          "full_free_overlapping_preparation_median_ms": 1.8832065,
+          "cpu_length_update_calls": 32,
+          "cpu_length_update_mean_ms": 2.2967328125,
+          "cpu_snapshot_producer_calls": 32,
+          "metadata_free_fraction": 0.004075619680142518,
+          "metadata_calls": 32,
+          "build_calls": 224,
+          "tolist_calls_within_build_per_metadata": 3.0,
+          "build_sum_per_metadata_ms": 0.560499375,
+          "metadata_mean_ms": 1.858015,
+          "finish_mean_ms": 45.7609196875,
+          "host_preparation_mean_ms": 49.527800625,
+          "free_within_host_preparation_per_call_ms": 2.40990953125,
+          "longest_contiguous_free_median_ms": 1.8832065,
+          "whole_interior_free_ratio": 0.044970129179665176,
+          "iteration_period_mean_ms": 80.49488067626953,
+          "window_ms": 2575.310592,
+          "db": "/experiment/hy4-decode-cpu-wait-20261202-run02/candidate-run01/profiles/dp2_pp0_tp0_dcp0_ep2_rank0_20070_20261202172412315_ascend_pt/ASCEND_PROFILER_OUTPUT/ascend_pytorch_profiler_2.db"
+        },
+        {
+          "rank": 3,
+          "full_free_overlapping_preparation_median_ms": 1.628511,
+          "cpu_length_update_calls": 32,
+          "cpu_length_update_mean_ms": 2.320823125,
+          "cpu_snapshot_producer_calls": 32,
+          "metadata_free_fraction": 0.004025125214254749,
+          "metadata_calls": 32,
+          "build_calls": 224,
+          "tolist_calls_within_build_per_metadata": 3.0,
+          "build_sum_per_metadata_ms": 0.5573953125,
+          "metadata_mean_ms": 1.8439643749999999,
+          "finish_mean_ms": 45.71063375,
+          "host_preparation_mean_ms": 49.371261249999996,
+          "free_within_host_preparation_per_call_ms": 2.1327576875,
+          "longest_contiguous_free_median_ms": 1.628511,
+          "whole_interior_free_ratio": 0.0407615315706355,
+          "iteration_period_mean_ms": 80.49312233924866,
+          "window_ms": 2575.310592,
+          "db": "/experiment/hy4-decode-cpu-wait-20261202-run02/candidate-run01/profiles/dp3_pp0_tp0_dcp0_ep3_rank0_20069_20261202172412316_ascend_pt/ASCEND_PROFILER_OUTPUT/ascend_pytorch_profiler_3.db"
+        }
+      ],
+      "performance": {
+        "Benchmark Duration": {
+          "total": "132902.6923 ms"
+        },
+        "Total Requests": {
+          "total": 128
+        },
+        "Failed Requests": {
+          "total": 0
+        },
+        "Success Requests": {
+          "total": 128
+        },
+        "Concurrency": {
+          "total": 29.6615
+        },
+        "Max Concurrency": {
+          "total": 32
+        },
+        "Request Throughput": {
+          "total": "0.9631 req/s"
+        },
+        "Total Input Tokens": {
+          "total": 16779904
+        },
+        "Total Generated Tokens": {
+          "total": 131072
+        },
+        "Input Token Throughput": {
+          "total": "126257.0661 token/s"
+        },
+        "Output Token Throughput": {
+          "total": "986.2253 token/s"
+        },
+        "Total Token Throughput": {
+          "total": "127243.2914 token/s"
+        }
+      },
+      "deterministic_probe_checks": [
+        {
+          "port": 8200,
+          "repeat_equal": true
+        },
+        {
+          "port": 8201,
+          "repeat_equal": true
+        },
+        {
+          "port": 8202,
+          "repeat_equal": true
+        },
+        {
+          "port": 8203,
+          "repeat_equal": true
+        }
+      ]
+    }
+  ],
+  "baseline_limit": "Historical baseline; user requested running only the modified version. No fresh baseline.",
+  "window_rule": "For each capture exclude first2 and last2 observed iterations; use four-rank common intersection.",
+  "queries": {
+    "names": "SELECT json_group_array(json_array(id,value)) FROM STRING_IDS WHERE\nvalue LIKE '%: build_attn_metadata' OR value LIKE '%hy_v4_flash/attention.py%: build'\nOR value LIKE '%model_state.py%: prepare_attn_with_engram'\nOR value LIKE '%engram_ops.py%: finish' OR value LIKE '%engram_ops.py%: _lookup_engram_rows_after_download'\nOR value LIKE '%tolist of Tensor%' OR value LIKE '%: _update_seq_lens_cpu' OR value LIKE '%: _copy_num_computed_tokens_to_cpu' ",
+    "free": "SELECT json_group_array(json_array(startNs,endNs)) FROM OVERLAP_ANALYSIS\nWHERE type=3 AND endNs>? AND startNs<?",
+    "frames": "Aggregate JSON over selected name IDs and integer start/end window"
+  },
+  "accuracy_limit": "Bitwise single-point tests and repeated greedy probes do not replace whole-model accuracy acceptance."
+}

@@ -1,0 +1,15 @@
+{
+  "archive_sha256_verified": true,
+  "sha256": "aa2cbf5536c760bbae482ee2ce827f1687e09a2d851fd3caad939ffecd51d2f8",
+  "traces": 4,
+  "databases": 4,
+  "kernel_csvs": 4,
+  "kernel_columns": {
+    "candidate-run01\\profiles\\dp0_pp0_tp0_dcp0_ep0_rank0_20067_20261202172412315_ascend_pt\\ASCEND_PROFILER_OUTPUT\\kernel_details.csv": 48,
+    "candidate-run01\\profiles\\dp1_pp0_tp0_dcp0_ep1_rank0_20068_20261202172412316_ascend_pt\\ASCEND_PROFILER_OUTPUT\\kernel_details.csv": 48,
+    "candidate-run01\\profiles\\dp2_pp0_tp0_dcp0_ep2_rank0_20070_20261202172412315_ascend_pt\\ASCEND_PROFILER_OUTPUT\\kernel_details.csv": 48,
+    "candidate-run01\\profiles\\dp3_pp0_tp0_dcp0_ep3_rank0_20069_20261202172412316_ascend_pt\\ASCEND_PROFILER_OUTPUT\\kernel_details.csv": 48
+  },
+  "directory": "D:\\ChatGPT\\hy4\\prof\\cpu-wait-1202-r2",
+  "profiles": "D:\\ChatGPT\\hy4\\prof\\cpu-wait-1202-r2\\candidate-run01\\profiles"
+}

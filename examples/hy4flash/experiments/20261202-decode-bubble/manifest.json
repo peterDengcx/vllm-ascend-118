@@ -1,0 +1,28 @@
+{
+  "parent_branch": "codex/hy4-verify-fusions-20261125",
+  "parent_commit": "36171c25152120fff3c6cdcfc484610434e145d6",
+  "default_enabled": true,
+  "new_user_switches": [],
+  "files": {
+    "vllm_ascend/models/hy_v4_flash/attention.py": {
+      "baseline_sha256": "c5ad69332703dc876e78a4f259c4b466a43891ee52626fe76cc49f050789cc96",
+      "candidate_sha256": "d73d9ac17b8d55916f35f5579dcc6f8e69642af4b4af95bec9d99238bd0f714d"
+    },
+    "vllm_ascend/models/hy_v4_flash/engram_ops.py": {
+      "baseline_sha256": "33d5692f3d55216e9568e3f6ea18768f28e0a6513bdf19acaafa7b48e89cfe41",
+      "candidate_sha256": "e24679884a0a7103b4739169f3b645195944ed1b858b52875e9be5a677da8c3d"
+    },
+    "vllm_ascend/models/hy_v4_flash/model_state.py": {
+      "baseline_sha256": "aa9b5cf277d31745d40333a4633c5449fa5e8a8c1feb206a947a1b35b231677d",
+      "candidate_sha256": "0f3a13be6017aa08ebcdce18242e953010519243cf7c5f4800d4777925350cf6"
+    },
+    "vllm_ascend/worker/v2/model_runner.py": {
+      "baseline_sha256": "8cafba91e6d2188149bc100732ced19f48a616a5cf9afaafde128e6cfdf39b1e",
+      "candidate_sha256": "eda38f67d5a05dd6f9d84e6cf3c0424da1ba15fb337e7af07fe8bfbc6280cebf"
+    },
+    "vllm/v1/worker/gpu/model_runner.py": {
+      "baseline_sha256": "c4c6dc2331e2e7bad76639f2e569225132b2ac8e43d91955fc1f56eafab00967",
+      "candidate_sha256": "e5d50bbce354b505a92a89d5541ed4ab955e6b06917313e3f937718a2ab3c748"
+    }
+  }
+}

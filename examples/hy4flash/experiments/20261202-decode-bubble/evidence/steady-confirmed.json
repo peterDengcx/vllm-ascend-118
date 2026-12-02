@@ -1,0 +1,102 @@
+{
+  "epoch": 1796232252.2413821,
+  "accepted": true,
+  "ranks": {
+    "0": {
+      "reasons": [],
+      "steps": 121,
+      "host_period_medians_s": [
+        0.073555588722229,
+        0.0740588903427124,
+        0.07451963424682617
+      ],
+      "batch_range": [
+        8,
+        8
+      ],
+      "padded_requests": [
+        8
+      ]
+    },
+    "1": {
+      "reasons": [],
+      "steps": 121,
+      "host_period_medians_s": [
+        0.073494553565979,
+        0.07412493228912354,
+        0.07450354099273682
+      ],
+      "batch_range": [
+        8,
+        8
+      ],
+      "padded_requests": [
+        8
+      ]
+    },
+    "2": {
+      "reasons": [],
+      "steps": 121,
+      "host_period_medians_s": [
+        0.07346737384796143,
+        0.07396578788757324,
+        0.07453715801239014
+      ],
+      "batch_range": [
+        8,
+        8
+      ],
+      "padded_requests": [
+        8
+      ]
+    },
+    "3": {
+      "reasons": [],
+      "steps": 121,
+      "host_period_medians_s": [
+        0.07342779636383057,
+        0.07404446601867676,
+        0.07449078559875488
+      ],
+      "batch_range": [
+        8,
+        8
+      ],
+      "padded_requests": [
+        8
+      ]
+    }
+  },
+  "running": 32.0,
+  "waiting": 0.0,
+  "three_window_output_token_rates": [
+    1101.021122302461,
+    1182.8955106947533,
+    1348.5411276162738
+  ],
+  "window_s": 9,
+  "host_periods_are_not_device_durations": true,
+  "three_window_scheduled_token_rates_by_rank": {
+    "0": [
+      656.0,
+      640.0,
+      640.0
+    ],
+    "1": [
+      656.0,
+      640.0,
+      640.0
+    ],
+    "2": [
+      656.0,
+      640.0,
+      640.0
+    ],
+    "3": [
+      656.0,
+      640.0,
+      640.0
+    ]
+  },
+  "steady_basis": "all four ranks exact batch8/padding8, FULL pure Decode, >=30 steps, 3x3s measured cycle medians and scheduled-token rates stable; published generation counters retained without gating"
+}

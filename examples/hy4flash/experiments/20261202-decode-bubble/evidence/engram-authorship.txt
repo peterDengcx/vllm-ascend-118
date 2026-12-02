@@ -1,0 +1,3 @@
+ee2522ebf9 (Codex 2026-11-18 16:49:15 +0800 317)     def prepare_attn(self, input_batch, cudagraph_mode, *args, **kwargs):
+ee2522ebf9 (Codex 2026-11-18 16:49:15 +0800 318)         self._graph_decode = cudagraph_mode == CUDAGraphMode.FULL
+ee2522ebf9 (Codex 2026-11-18 16:49:15 +0800 319)         return super().prepare_attn(input_batch, cudagraph_mode, *args, **kwargs)

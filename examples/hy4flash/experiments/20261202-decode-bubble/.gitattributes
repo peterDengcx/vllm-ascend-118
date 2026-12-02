@@ -1,0 +1,3 @@
+# Preserve byte-exact source, patch and evidence hashes on Windows checkouts.
+* -text whitespace=cr-at-eol
+*.patch -whitespace

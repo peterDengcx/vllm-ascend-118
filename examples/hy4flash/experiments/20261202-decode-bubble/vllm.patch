@@ -1,0 +1,20 @@
+--- a/vllm/v1/worker/gpu/model_runner.py
++++ b/vllm/v1/worker/gpu/model_runner.py
+@@ -2030,8 +2030,16 @@
+                     [g for g in groups if not isinstance(g.kv_cache_spec, MambaSpec)]
+                     for groups in attn_groups
+                 ]
+-            attn_metadata = self.model_state.prepare_attn(
++            # Optional model-local preparation; existing models retain the same call.
++            prepare_attn = getattr(self.model_state, "prepare_attn_with_engram", None)
++            if prepare_attn is None:
++                prepare_attn = self.model_state.prepare_attn
++                model_prepare_args = ()
++            else:
++                model_prepare_args = (self.req_states,)
++            attn_metadata = prepare_attn(
+                 input_batch,
++                *model_prepare_args,
+                 batch_desc.cg_mode,
+                 block_tables,
+                 slot_mappings,
